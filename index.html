@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#101522"><meta name="description" content="Clash Royale KI Coach – Deckanalyse und Trainingssimulation">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <title>Royale AI Coach</title>
+</head>
+<body>
+<header><div class="brand"><div class="logo">⚔</div><div><b>ROYALE AI</b><small>COACH · EXPERIMENTAL</small></div></div><span class="pill">LOCAL BUILD 0.1</span></header>
+<main>
+<section class="hero"><p class="eyebrow">DEIN STRATEGIE-LABOR</p><h1>Spiele klüger.<br><em>Trainiere besser.</em></h1><p>Decks bewerten, Matchups verstehen und eigene Trainingsideen testen.</p></section>
+<nav class="tabs"><button class="tab active" data-tab="deck">Deck-Labor</button><button class="tab" data-tab="training">Training</button><button class="tab" data-tab="coach">Match-Coach</button></nav>
+<section id="deck" class="panel active">
+  <div class="section-head"><div><p class="eyebrow">01 / DECK ANALYSE</p><h2>Dein Deck</h2></div><span class="pill">8 Karten</span></div>
+  <p class="muted">Trage deine acht Karten ein. Die Vorschläge sind editierbar und werden nur lokal auf diesem Gerät gespeichert.</p>
+  <div id="cards" class="cards"></div>
+  <div class="stats"><div><small>Ø Elixier</small><strong id="avg">3.0</strong></div><div><small>Zauber</small><strong id="spells">0</strong></div><div><small>Truppen</small><strong id="troops">0</strong></div></div>
+  <div class="actions"><button id="analyze" class="primary">Deck analysieren</button><button id="reset" class="secondary">Zurücksetzen</button></div>
+  <div id="analysis" class="result"><b>Analyse bereit</b><p>Wähle deine Karten und starte die Analyse.</p></div>
+</section>
+<section id="training" class="panel">
+  <div class="section-head"><div><p class="eyebrow">02 / SELF-PLAY</p><h2>Trainings-Simulation</h2></div><span class="pill">Demo-Modell</span></div>
+  <p class="muted">Ein kleines lokales Lernexperiment: Die App bewertet einfache strategische Profile. Es ist noch kein vollständiges Clash-Royale-Spielmodell.</p>
+  <div class="train-grid"><div><small>Trainingsrunden</small><strong id="rounds">0</strong></div><div><small>Beste Bewertung</small><strong id="best">–</strong></div></div>
+  <button id="train" class="primary wide">100 Trainingsläufe starten</button>
+  <div class="progress"><div id="bar"></div></div><div id="trainlog" class="result"><b>Bereit</b><p>Starte Trainingsläufe, um Kandidaten zu vergleichen.</p></div>
+</section>
+<section id="coach" class="panel">
+  <div class="section-head"><div><p class="eyebrow">03 / MATCH COACH</p><h2>Spielsituation</h2></div><span class="pill">Manuelle Analyse</span></div>
+  <label>Dein Elixier <output id="myval">5</output><input id="myelixir" type="range" min="0" max="10" value="5"></label>
+  <label>Gegnerisches Elixier (geschätzt) <output id="oppval">5</output><input id="oppelixir" type="range" min="0" max="10" value="5"></label>
+  <label>Spielphase<select id="phase"><option>Startphase</option><option>Normale Elixierphase</option><option>Doppel-Elixier</option><option>Letzte 60 Sekunden</option></select></label>
+  <label>Was passiert gerade?<textarea id="situation" rows="3" placeholder="z. B. Gegner setzt Riese hinten links, ich habe Tesla und Feuerball..."></textarea></label>
+  <button id="coachbtn" class="primary wide">Taktik-Empfehlung anzeigen</button>
+  <div id="coachresult" class="result"><b>Bereit für deine Situation</b><p>Beschreibe kurz das gegnerische Play.</p></div>
+  <p class="fine">Die Empfehlung ist eine taktische Hilfestellung, keine automatische Steuerung des Spiels.</p>
+</section>
+</main>
+<footer>Royale AI Coach · Eigenständiges Fan-Projekt · Nicht mit Supercell verbunden.</footer>
+<script src="app.js"></script>
+</body></html>

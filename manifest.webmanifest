@@ -1,0 +1,9 @@
+{
+  "name": "Royale AI Coach",
+  "short_name": "Royale AI",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b101a",
+  "theme_color": "#101522",
+  "description": "Deckanalyse und Trainingssimulation für Clash Royale"
+}
