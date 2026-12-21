@@ -7,7 +7,7 @@
   <title>Royale AI Coach</title>
 </head>
 <body>
-<header><div class="brand"><div class="logo">⚔</div><div><b>ROYALE AI</b><small>COACH · EXPERIMENTAL</small></div></div><span class="pill">LOCAL BUILD 0.1</span></header>
+<header><div class="brand"><div class="logo">⚔</div><div><b>ROYALE AI</b><small>COACH · EXPERIMENTAL</small></div></div><span class="pill">LOCAL BUILD 0.2</span></header>
 <main>
 <section class="hero"><p class="eyebrow">DEIN STRATEGIE-LABOR</p><h1>Spiele klüger.<br><em>Trainiere besser.</em></h1><p>Decks bewerten, Matchups verstehen und eigene Trainingsideen testen.</p></section>
 <nav class="tabs"><button class="tab active" data-tab="deck">Deck-Labor</button><button class="tab" data-tab="training">Training</button><button class="tab" data-tab="coach">Match-Coach</button></nav>
@@ -24,7 +24,7 @@
   <p class="muted">Ein kleines lokales Lernexperiment: Die App bewertet einfache strategische Profile. Es ist noch kein vollständiges Clash-Royale-Spielmodell.</p>
   <div class="train-grid"><div><small>Trainingsrunden</small><strong id="rounds">0</strong></div><div><small>Beste Bewertung</small><strong id="best">–</strong></div></div>
   <button id="train" class="primary wide">100 Trainingsläufe starten</button>
-  <div class="progress"><div id="bar"></div></div><div id="trainlog" class="result"><b>Bereit</b><p>Starte Trainingsläufe, um Kandidaten zu vergleichen.</p></div>
+  <div class="progress"><div id="bar"></div></div><div class="result"><h2>Q-Learning Labor</h2><p>Abstraktes Duellmodell: Elixier, Angriff, Verteidigung und Turmschaden. Keine echten Match-Winrates.</p><p>Simulationen: <strong id="rl-count">0</strong> · Simulierte Siege: <strong id="rl-wins">–</strong> · Zustände: <strong id="rl-states">0</strong></p><button class="primary wide" id="rl-train">500 Lernrunden starten</button><button class="secondary wide" id="rl-reset">Lernstand löschen</button><p id="rl-status" aria-live="polite"></p></div><div id="trainlog" class="result"><b>Bereit</b><p>Starte Trainingsläufe, um Kandidaten zu vergleichen.</p></div>
 </section>
 <section id="coach" class="panel">
   <div class="section-head"><div><p class="eyebrow">03 / MATCH COACH</p><h2>Spielsituation</h2></div><span class="pill">Manuelle Analyse</span></div>
@@ -34,9 +34,9 @@
   <label>Was passiert gerade?<textarea id="situation" rows="3" placeholder="z. B. Gegner setzt Riese hinten links, ich habe Tesla und Feuerball..."></textarea></label>
   <button id="coachbtn" class="primary wide">Taktik-Empfehlung anzeigen</button>
   <div id="coachresult" class="result"><b>Bereit für deine Situation</b><p>Beschreibe kurz das gegnerische Play.</p></div>
-  <p class="fine">Die Empfehlung ist eine taktische Hilfestellung, keine automatische Steuerung des Spiels.</p>
+  <div class="result"><label><input type="checkbox" id="rl-threat"> Gegnerischer Angriff droht</label><button class="primary wide" id="rl-advice">Gelernte Aktion abfragen</button><p id="rl-output" aria-live="polite"></p></div><p class="fine">Die Empfehlung ist eine taktische Hilfestellung, keine automatische Steuerung des Spiels.</p>
 </section>
 </main>
 <footer>Royale AI Coach · Eigenständiges Fan-Projekt · Nicht mit Supercell verbunden.</footer>
-<script src="app.js"></script>
+<script src="app.js"></script><script src="rl.js"></script>
 </body></html>
