@@ -1,0 +1,629 @@
+{
+  "version": 1,
+  "verified_current_patch": false,
+  "cards": [
+    {
+      "id": 0,
+      "name": "Schweinereiter",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "win",
+        "ground"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Ritter",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "minitank"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Tesla",
+      "elixir": 4,
+      "type": "building",
+      "tags": [
+        "air",
+        "defense"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Feuerball",
+      "elixir": 4,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "air"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Skelette",
+      "elixir": 1,
+      "type": "troop",
+      "tags": [
+        "swarm",
+        "ground"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Eisgeist",
+      "elixir": 1,
+      "type": "troop",
+      "tags": [
+        "control",
+        "air"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Der Holzstamm",
+      "elixir": 2,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "ground"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Musketierin",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "air",
+        "ranged"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Riese",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "win",
+        "tank"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Golem",
+      "elixir": 8,
+      "type": "troop",
+      "tags": [
+        "win",
+        "tank"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Lavahund",
+      "elixir": 7,
+      "type": "troop",
+      "tags": [
+        "win",
+        "flying",
+        "tank"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Ballon",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "win",
+        "flying"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Königsriese",
+      "elixir": 6,
+      "type": "troop",
+      "tags": [
+        "win",
+        "tank"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Miner",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "win",
+        "ground"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Goblinfass",
+      "elixir": 3,
+      "type": "spell",
+      "tags": [
+        "win",
+        "swarm"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Friedhof",
+      "elixir": 5,
+      "type": "spell",
+      "tags": [
+        "win",
+        "swarm"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Mörser",
+      "elixir": 4,
+      "type": "building",
+      "tags": [
+        "win",
+        "splash"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "X-Bogen",
+      "elixir": 6,
+      "type": "building",
+      "tags": [
+        "win",
+        "ranged"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "P.E.K.K.A.",
+      "elixir": 7,
+      "type": "troop",
+      "tags": [
+        "tankkiller",
+        "ground"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Mini-P.E.K.K.A.",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "tankkiller",
+        "ground"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Infernoturm",
+      "elixir": 5,
+      "type": "building",
+      "tags": [
+        "tankkiller",
+        "air"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Infernodrache",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "tankkiller",
+        "air",
+        "flying"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Kanone",
+      "elixir": 3,
+      "type": "building",
+      "tags": [
+        "defense",
+        "ground"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Bombenturm",
+      "elixir": 4,
+      "type": "building",
+      "tags": [
+        "defense",
+        "splash"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Walküre",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "splash",
+        "ground"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Magier",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "splash",
+        "air"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Babydrache",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "splash",
+        "air",
+        "flying"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Bogenschützen",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "air",
+        "ranged"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Lakaien",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "air",
+        "flying",
+        "swarm"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Fledermäuse",
+      "elixir": 2,
+      "type": "troop",
+      "tags": [
+        "air",
+        "flying",
+        "swarm"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Skelettarmee",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "swarm",
+        "ground"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Goblingang",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "swarm",
+        "air"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Goblins",
+      "elixir": 2,
+      "type": "troop",
+      "tags": [
+        "swarm",
+        "ground"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Pfeile",
+      "elixir": 3,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "air"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Blitz",
+      "elixir": 6,
+      "type": "spell",
+      "tags": [
+        "air",
+        "control"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Gift",
+      "elixir": 4,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "air"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Rakete",
+      "elixir": 6,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "air"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Zap",
+      "elixir": 2,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "control",
+        "air"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Riesenschneeball",
+      "elixir": 2,
+      "type": "spell",
+      "tags": [
+        "splash",
+        "control",
+        "air"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Tornado",
+      "elixir": 3,
+      "type": "spell",
+      "tags": [
+        "control",
+        "air"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Erdbeben",
+      "elixir": 3,
+      "type": "spell",
+      "tags": [
+        "ground"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Banditin",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "ground"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Königsgeist",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "splash"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Elektromagier",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "air",
+        "control"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Jäger",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "air",
+        "tankkiller"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Megaknight",
+      "elixir": 7,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "splash"
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Königsschweine",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "win",
+        "swarm"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Rammbock",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "win",
+        "ground"
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Widderreiterin",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "win",
+        "control"
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Koboldriese",
+      "elixir": 6,
+      "type": "troop",
+      "tags": [
+        "win",
+        "tank"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Phönix",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "air",
+        "flying"
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Prinz",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "tankkiller"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Dunkler Prinz",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "splash"
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Eisgolem",
+      "elixir": 2,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "minitank"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Bomber",
+      "elixir": 2,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "splash"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Feuerwerkerin",
+      "elixir": 3,
+      "type": "troop",
+      "tags": [
+        "air",
+        "splash"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Elektrogeist",
+      "elixir": 1,
+      "type": "troop",
+      "tags": [
+        "air",
+        "control"
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Feuergeist",
+      "elixir": 1,
+      "type": "troop",
+      "tags": [
+        "air",
+        "splash"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Mutterhexe",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "air"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Hexe",
+      "elixir": 5,
+      "type": "troop",
+      "tags": [
+        "air",
+        "splash"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Nachthexe",
+      "elixir": 4,
+      "type": "troop",
+      "tags": [
+        "ground"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Sparky",
+      "elixir": 6,
+      "type": "troop",
+      "tags": [
+        "ground",
+        "splash"
+      ]
+    }
+  ]
+}
